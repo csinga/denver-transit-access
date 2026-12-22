@@ -1,0 +1,20 @@
+{
+  "walking": {
+    "minutes": {
+      "Market": 19,
+      "Central": 38,
+      "Campus": null,
+      "Remote": null
+    },
+    "jobs": 150
+  },
+  "transit": {
+    "minutes": {
+      "Market": 13.0,
+      "Central": 18.0,
+      "Campus": 29.0,
+      "Remote": null
+    },
+    "jobs": 1300
+  }
+}

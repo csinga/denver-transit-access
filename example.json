@@ -1,0 +1,52 @@
+{
+  "origin": "Home",
+  "cutoff_min": 30,
+  "headway": {
+    "A": 10,
+    "B": 12
+  },
+  "jobs": {
+    "Market": 150,
+    "Central": 700,
+    "Campus": 450,
+    "Remote": 300
+  },
+  "edges": [
+    [
+      "Home",
+      "West",
+      4,
+      "walk"
+    ],
+    [
+      "West",
+      "Market",
+      4,
+      "A"
+    ],
+    [
+      "Market",
+      "Central",
+      5,
+      "A"
+    ],
+    [
+      "Central",
+      "Campus",
+      5,
+      "B"
+    ],
+    [
+      "Home",
+      "Market",
+      19,
+      "walk"
+    ],
+    [
+      "Market",
+      "Central",
+      19,
+      "walk"
+    ]
+  ]
+}
