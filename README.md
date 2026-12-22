@@ -1,5 +1,7 @@
 # How many jobs are reachable in half an hour?
 
+[Portfolio study](https://csinga.github.io/projects/denver/) · [Figure 1](https://csinga.github.io/media/denver-1.png)
+
 I use a small Denver-inspired network to compare walking with a walk-and-transit trip. Staying on a bus and changing lines have different time costs. The search retains the active line at each stop so those costs are counted consistently.
 
 At 30 minutes, the example reaches 150 jobs on foot and 1,300 with transit. The disconnected destination remains unreachable in both scenarios.
